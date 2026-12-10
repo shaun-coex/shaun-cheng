@@ -7,29 +7,22 @@
       name="description"
       content="Shaun Cheng is a full-stack web and mobile developer specializing in React, Node.js, Angular, React Native, AI, and blockchain products."
     />
-    <title>Shaun Cheng | Full-stack Web & Mobile Developer</title>
+    <title>Shaun Cheng — Full-stack Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="site-shell">
-      <header class="site-header" data-header>
-        <a class="brand" href="#top" aria-label="Shaun Cheng home">
-          <span class="brand-mark">SC</span>
-          <span>
-            <strong>Shaun Cheng</strong>
-            <small>Full-stack Developer</small>
-          </span>
-        </a>
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#top">Shaun Cheng</a>
 
-        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation">
-          <span></span>
-          <span></span>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation" aria-expanded="false">
+          Menu
         </button>
 
         <nav class="site-nav" data-nav>
@@ -38,274 +31,220 @@
           <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
         </nav>
-      </header>
+      </div>
+    </header>
 
-      <main id="top">
-        <section class="hero section-pad">
-          <div class="hero-grid">
-            <div class="hero-copy reveal">
-              <p class="eyebrow">Point Seven Studio · Beiseker, Alberta, Canada</p>
-              <h1>Building polished web, mobile, AI, and blockchain products from idea to launch.</h1>
-              <p class="hero-lede">
-                Shaun Cheng is a senior full-stack developer with 11 years of software experience,
-                8 years across React, Node.js, Angular, and React Native, and a strong track record
-                delivering performant interfaces, production back ends, and app-store-ready mobile products.
-              </p>
-              <div class="hero-actions">
-                <a class="button primary" href="#work">Explore Portfolio</a>
-                <a class="button ghost" href="#contact">Hire Shaun</a>
-              </div>
-            </div>
-
-            <aside class="hero-card reveal" aria-label="Profile summary">
-              <div class="availability-pill">Working with Point Seven Studio</div>
-              <div class="profile-orb">
-                <img src="./assets/shaun-cheng.png" alt="Shaun Cheng" />
-              </div>
-              <h2>Web & Mobile Developer</h2>
-              <p>
-                MERN, MEAN, Next.js, Django, machine learning, LLMs, Ethereum, Solidity,
-                Solana, and cloud-native delivery.
-              </p>
-              <div class="hero-tech">
-                <span>React</span>
-                <span>Node.js</span>
-                <span>Angular</span>
-                <span>React Native</span>
-                <span>AI</span>
-                <span>Web3</span>
-              </div>
-            </aside>
+    <main id="top">
+      <section class="hero container">
+        <div class="hero-copy">
+          <h1>Shaun Cheng</h1>
+          <p class="hero-role">Full-stack web &amp; mobile developer · Team Lead at Point Seven Studio</p>
+          <p class="hero-lede">
+            I build web, mobile, AI and blockchain products end to end — from the interface to the
+            API to the app store release. 11 years in software, 8 of them shipping React, Node.js,
+            Angular and React Native in production.
+          </p>
+          <p class="hero-meta">Based in Beiseker, Alberta, Canada</p>
+          <div class="hero-actions">
+            <a class="button primary" href="mailto:shaun@pointsevenstudio.com">Get in touch</a>
+            <a class="button" href="#work">See my work</a>
           </div>
+        </div>
+        <img class="hero-photo" src="./assets/shaun-cheng.png" alt="Portrait of Shaun Cheng" width="320" height="320" />
+      </section>
 
-          <div class="metrics reveal" aria-label="Career highlights">
-            <article>
-              <strong data-count="11">0</strong>
-              <span>Years full-stack</span>
-            </article>
-            <article>
-              <strong data-count="8">0</strong>
-              <span>Years React / Node</span>
-            </article>
-            <article>
-              <strong data-count="12">0</strong>
-              <span>Mobile apps built</span>
-            </article>
-            <article>
-              <strong data-count="63000">0</strong>
-              <span>First-month app downloads</span>
-            </article>
-          </div>
-        </section>
+      <section class="container facts" aria-label="Career highlights">
+        <div><strong>11+</strong><span>years building software</span></div>
+        <div><strong>8+</strong><span>years with React &amp; Node.js</span></div>
+        <div><strong>12</strong><span>mobile apps shipped</span></div>
+        <div><strong>63k</strong><span>downloads in an app's first month</span></div>
+      </section>
 
-        <section class="section-pad" id="work">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Selected portfolio</p>
-            <h2>Products with strong UX, reliable architecture, and measurable delivery.</h2>
-          </div>
+      <section class="container section" id="work">
+        <h2 class="section-title">Selected work</h2>
 
-          <div class="project-grid">
-            <article class="project-card featured reveal">
-              <div>
-                <span class="project-type">React · Next.js · Strapi · Mapbox</span>
+        <div class="projects">
+          <article class="project project-wide">
+            <a class="project-shot" href="https://cdsvic.org.au/" target="_blank" rel="noreferrer">
+              <img src="./assets/projects/cds.jpg" alt="Homepage of Victoria's Container Deposit Scheme website" loading="lazy" width="1200" height="750" />
+            </a>
+            <div class="project-body">
+              <div class="project-head">
                 <h3>Container Exchange Services</h3>
-                <p>
-                  Built core UI foundations, dynamic layout components, GraphQL integrations,
-                  a release countdown, and an interactive Mapbox experience for Victoria's
-                  Container Deposit.
-                </p>
+                <span class="project-year">2023</span>
               </div>
-              <a href="https://cdsvic.org.au/" target="_blank" rel="noreferrer">Visit project</a>
-            </article>
-
-            <article class="project-card reveal">
-              <span class="project-type">Angular 14 · TypeScript · Animations</span>
-              <h3>Drowzee</h3>
               <p>
-                Created a responsive sleep-tech website with refined scroll animations and a
-                performance budget that brought loading under 1.5 seconds.
+                Public and member portals for Victoria's Container Deposit Scheme. I built the core UI
+                foundations, dynamic layout components, GraphQL integrations, a release countdown and
+                the interactive Mapbox refund-point finder.
               </p>
-              <a href="https://www.drowzee.com/" target="_blank" rel="noreferrer">Visit project</a>
-            </article>
-
-            <article class="project-card reveal">
-              <span class="project-type">React · Next.js · WordPress · GraphQL</span>
-              <h3>Ai4 Conference Website</h3>
-              <p>
-                Delivered a Figma-led responsive conference site with WordPress content APIs,
-                carousel systems, and immersive video background sections.
-              </p>
-              <a href="https://ai4-2024-website.web.app/" target="_blank" rel="noreferrer">Visit project</a>
-            </article>
-
-            <article class="project-card reveal">
-              <span class="project-type">React Native · Fastlane · CircleCI</span>
-              <h3>Beyond Finance</h3>
-              <p>
-                Improved mobile release pipelines, fixed scripts and tests, added feedback
-                workflows, and prepared deployments for App Store and Google Play.
-              </p>
-              <a href="https://apps.apple.com/us/app/beyond-finance/id1545633608" target="_blank" rel="noreferrer">View app</a>
-            </article>
-
-            <article class="project-card reveal">
-              <span class="project-type">React · Web3.js · Solidity · NFT</span>
-              <h3>Bitgraphix</h3>
-              <p>
-                Built animated NFT galleries and blockchain content experiences with MetaMask
-                integration for collecting, buying, and trading digital assets.
-              </p>
-              <a href="https://bitgraphix.netlify.app/" target="_blank" rel="noreferrer">Visit project</a>
-            </article>
-          </div>
-        </section>
-
-        <section class="section-pad split-section" id="experience">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Experience</p>
-            <h2>From startup MVPs to enterprise portals and production mobile apps.</h2>
-          </div>
-
-          <div class="timeline">
-            <article class="timeline-item reveal">
-              <span>2025 - Present</span>
-              <div>
-                <h3>Team Lead &amp; Senior AI Engineer · Point Seven Studio</h3>
-                <ul>
-                  <li>
-                    Architected and deployed a Dota 2 Hero Selection Assistant using the Steam API
-                    and OpenAI GPT models to deliver real-time hero recommendations.
-                  </li>
-                  <li>
-                    Led a Chinese Xiangqi game with an integrated AI training pipeline, enabling
-                    autonomous agents to learn stronger strategic play.
-                  </li>
-                  <li>
-                    Managed six senior developers across more than six concurrent freelance projects,
-                    directing architecture, code quality, and delivery timelines.
-                  </li>
-                  <li>
-                    Delivered production-grade React, Angular, and Node.js applications with
-                    Generative AI features and Cursor-assisted development workflows.
-                  </li>
-                </ul>
-              </div>
-            </article>
-            <article class="timeline-item reveal">
-              <span>2024</span>
-              <div>
-                <h3>Front-end Angular Expert · Teknika Corporation</h3>
-                <p>
-                  Led Angular delivery, code reviews, scrum milestones, admin portal work,
-                  and API setup across Rails and React systems.
-                </p>
-              </div>
-            </article>
-            <article class="timeline-item reveal">
-              <span>2023</span>
-              <div>
-                <h3>Senior Full-stack Developer · Container Exchange Services</h3>
-                <p>
-                  Engineered public and member portals using React, Next.js, Auth0, Strapi,
-                  GraphQL, PostgreSQL, Prisma, tRPC, and Mapbox.
-                </p>
-              </div>
-            </article>
-            <article class="timeline-item reveal">
-              <span>2022</span>
-              <div>
-                <h3>Senior React Native Developer · Beyond Finance</h3>
-                <p>
-                  Managed CI/CD, Fastlane app releases, feedback features, and production
-                  mobile delivery workflows for finance users.
-                </p>
-              </div>
-            </article>
-            <article class="timeline-item reveal">
-              <span>2021 - 2022</span>
-              <div>
-                <h3>Senior Full-stack Developer · Bitgraphix</h3>
-                <p>
-                  Developed Web3 dashboards, NFT commerce flows, premium visual content,
-                  MetaMask integrations, and Netlify deployments.
-                </p>
-              </div>
-            </article>
-            <article class="timeline-item reveal">
-              <span>2010 - 2022</span>
-              <div>
-                <h3>Freelance Software Developer</h3>
-                <p>
-                  Built websites, PWAs, SPAs, dashboards, APIs, native apps, WordPress products,
-                  and CTO-level technical foundations across many client engagements.
-                </p>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section class="section-pad expertise-band">
-          <div class="expertise-card reveal">
-            <p class="eyebrow">Signature strength</p>
-            <h2>The most amazing thing Shaun has developed is Drowzee's sleep-management website.</h2>
-            <p>
-              The project combined Angular, TypeScript, animation systems, payments, Firebase,
-              Express.js, and a strict performance target to create a polished marketing and product
-              experience for a sleep technology company.
-            </p>
-          </div>
-        </section>
-
-        <section class="section-pad" id="skills">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Core stack</p>
-            <h2>A broad toolkit, organized around shipping complete products.</h2>
-          </div>
-
-          <div class="skills-grid">
-            <article class="skill-card reveal">
-              <h3>Front end</h3>
-              <p>React, Angular, Vue, Next.js, Svelte, Redux, Material UI, Tailwind CSS, animations, responsive UI, dashboards.</p>
-            </article>
-            <article class="skill-card reveal">
-              <h3>Back end</h3>
-              <p>Node.js, Express, NestJS, Django, Flask, Ruby on Rails, GraphQL, REST APIs, Strapi, tRPC, microservices.</p>
-            </article>
-            <article class="skill-card reveal">
-              <h3>Mobile</h3>
-              <p>React Native, Swift, Objective-C, Android, Java, Flutter, Ionic, Fastlane, App Store, Google Play.</p>
-            </article>
-            <article class="skill-card reveal">
-              <h3>AI & Data</h3>
-              <p>Python, machine learning, deep learning, LLMs, OpenAI API, AI chatbots, D3.js, Highcharts, Chart.js.</p>
-            </article>
-            <article class="skill-card reveal">
-              <h3>Blockchain</h3>
-              <p>Ethereum, Solidity, Solana, Web3.js, MetaMask, smart contracts, NFT marketplaces, cryptocurrency products.</p>
-            </article>
-            <article class="skill-card reveal">
-              <h3>Cloud & DevOps</h3>
-              <p>AWS, Google Cloud, Azure, Firebase, Docker, Kubernetes, CircleCI, Netlify, Vercel, Heroku, CI/CD.</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="section-pad contact-section" id="contact">
-          <div class="contact-card reveal">
-            <p class="eyebrow">Let's build</p>
-            <h2>Need a senior developer who can own the interface, the API, and the delivery path?</h2>
-            <p>
-              Shaun is currently working with Point Seven Studio and is reachable for
-              product-focused web, mobile, AI, and blockchain conversations.
-            </p>
-            <div class="contact-actions">
-              <a class="button primary" href="mailto:shaun@pointsevenstudio.com">Start a conversation</a>
-              <a class="button ghost" href="#top">Back to top</a>
+              <p class="project-stack">React · Next.js · Strapi · GraphQL · Mapbox</p>
+              <a class="project-link" href="https://cdsvic.org.au/" target="_blank" rel="noreferrer">cdsvic.org.au ↗</a>
             </div>
-          </div>
-        </section>
-      </main>
-    </div>
+          </article>
+
+          <article class="project">
+            <a class="project-shot" href="https://www.drowzee.com/" target="_blank" rel="noreferrer">
+              <img src="./assets/projects/drowzee.jpg" alt="Drowzee EEG sleep earbuds product render" loading="lazy" width="1200" height="750" />
+            </a>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Drowzee</h3>
+                <span class="project-year">Angular</span>
+              </div>
+              <p>
+                Marketing and product site for an EEG sleep-tech company, with scroll-driven animations,
+                payments and Firebase — built to a strict budget of under 1.5s load time.
+              </p>
+              <p class="project-stack">Angular 14 · TypeScript · Firebase · Express</p>
+              <a class="project-link" href="https://www.drowzee.com/" target="_blank" rel="noreferrer">drowzee.com ↗</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-shot" href="https://ai4-2024-website.web.app/" target="_blank" rel="noreferrer">
+              <img src="./assets/projects/ai4.jpg" alt="Ai4 2024 conference website pass selection section" loading="lazy" width="1200" height="750" />
+            </a>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Ai4 Conference 2024</h3>
+                <span class="project-year">2024</span>
+              </div>
+              <p>
+                Responsive site for the Ai4 AI industry conference in Las Vegas, built from Figma with
+                WordPress as a headless CMS, carousels and full-bleed video sections.
+              </p>
+              <p class="project-stack">React · Next.js · WordPress · GraphQL</p>
+              <a class="project-link" href="https://ai4-2024-website.web.app/" target="_blank" rel="noreferrer">ai4-2024-website.web.app ↗</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-shot" href="https://apps.apple.com/us/app/beyond-finance/id1545633608" target="_blank" rel="noreferrer">
+              <img src="./assets/projects/beyond.jpg" alt="Beyond Finance app listing on the App Store" loading="lazy" width="1200" height="750" />
+            </a>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Beyond Finance</h3>
+                <span class="project-year">2022</span>
+              </div>
+              <p>
+                Debt-resolution app rated 4.9 from 20k ratings. I rebuilt the release pipeline, fixed
+                scripts and tests, added in-app feedback, and shipped to the App Store and Google Play.
+              </p>
+              <p class="project-stack">React Native · Fastlane · CircleCI</p>
+              <a class="project-link" href="https://apps.apple.com/us/app/beyond-finance/id1545633608" target="_blank" rel="noreferrer">View on the App Store ↗</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-shot" href="https://bitgraphix.netlify.app/" target="_blank" rel="noreferrer">
+              <img src="./assets/projects/bitgraphix.jpg" alt="Bitgraphix homepage with 3D Bitcoin artwork" loading="lazy" width="1200" height="750" />
+            </a>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Bitgraphix</h3>
+                <span class="project-year">2021–22</span>
+              </div>
+              <p>
+                Premium visual content studio for Bitcoin and blockchain brands. Animated NFT galleries,
+                an NFT shop, and MetaMask wallet integration for buying and trading.
+              </p>
+              <p class="project-stack">React · Web3.js · Solidity</p>
+              <a class="project-link" href="https://bitgraphix.netlify.app/" target="_blank" rel="noreferrer">bitgraphix.netlify.app ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="experience">
+        <h2 class="section-title">Experience</h2>
+
+        <ol class="timeline">
+          <li>
+            <span class="when">2025 — Present</span>
+            <div>
+              <h3>Team Lead &amp; Senior AI Engineer</h3>
+              <p class="where">Point Seven Studio</p>
+              <ul>
+                <li>Built a Dota 2 hero-selection assistant on the Steam API and OpenAI models that gives real-time pick recommendations.</li>
+                <li>Led a Chinese Xiangqi game with an AI training pipeline so agents learn stronger strategic play.</li>
+                <li>Manage six senior developers across six-plus concurrent client projects — architecture, code review and delivery.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="when">2024</span>
+            <div>
+              <h3>Front-end Angular Expert</h3>
+              <p class="where">Teknika Corporation</p>
+              <p>Led Angular delivery, code reviews and sprint milestones; built admin portals and APIs across Rails and React systems.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2023</span>
+            <div>
+              <h3>Senior Full-stack Developer</h3>
+              <p class="where">Container Exchange Services</p>
+              <p>Public and member portals with React, Next.js, Auth0, Strapi, GraphQL, PostgreSQL, Prisma, tRPC and Mapbox.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2022</span>
+            <div>
+              <h3>Senior React Native Developer</h3>
+              <p class="where">Beyond Finance</p>
+              <p>CI/CD, Fastlane releases, in-app feedback and production mobile delivery.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2021 — 2022</span>
+            <div>
+              <h3>Senior Full-stack Developer</h3>
+              <p class="where">Bitgraphix</p>
+              <p>Web3 dashboards, NFT commerce flows, MetaMask integration and Netlify deployments.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2010 — 2022</span>
+            <div>
+              <h3>Freelance Software Developer</h3>
+              <p class="where">Independent</p>
+              <p>Websites, PWAs, dashboards, APIs, native apps and WordPress builds for a wide range of clients.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="container section" id="skills">
+        <h2 class="section-title">Skills</h2>
+
+        <dl class="skills">
+          <div><dt>Front end</dt><dd>React, Angular, Vue, Next.js, Svelte, Redux, Tailwind CSS, Material UI</dd></div>
+          <div><dt>Back end</dt><dd>Node.js, Express, NestJS, Django, Flask, Ruby on Rails, GraphQL, REST, tRPC, Strapi</dd></div>
+          <div><dt>Mobile</dt><dd>React Native, Swift, Objective-C, Android (Java), Flutter, Ionic, Fastlane</dd></div>
+          <div><dt>AI &amp; data</dt><dd>Python, machine learning, LLMs, OpenAI API, D3.js, Highcharts</dd></div>
+          <div><dt>Blockchain</dt><dd>Ethereum, Solidity, Solana, Web3.js, smart contracts, NFT marketplaces</dd></div>
+          <div><dt>Cloud &amp; DevOps</dt><dd>AWS, Google Cloud, Azure, Firebase, Docker, Kubernetes, CircleCI, Vercel</dd></div>
+        </dl>
+      </section>
+
+      <section class="container section contact" id="contact">
+        <h2>Have a project in mind?</h2>
+        <p>
+          I'm currently with Point Seven Studio and open to conversations about web, mobile, AI and
+          blockchain products.
+        </p>
+        <a class="contact-email" href="mailto:shaun@pointsevenstudio.com">shaun@pointsevenstudio.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span data-year>2026</span> Shaun Cheng</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
 
     <script type="module" src="script.js"></script>
   </body>
