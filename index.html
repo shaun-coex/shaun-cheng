@@ -15,6 +15,19 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script>
+      // Hide reveal targets before first paint, but only keep them hidden if
+      // script.js actually runs (it adds .motion-ready). Module scripts execute
+      // before DOMContentLoaded, so if it failed to load we show everything.
+      (function () {
+        var root = document.documentElement;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        root.classList.add("motion");
+        document.addEventListener("DOMContentLoaded", function () {
+          if (!root.classList.contains("motion-ready")) root.classList.remove("motion");
+        });
+      })();
+    </script>
   </head>
   <body>
     <header class="site-header" data-header>
@@ -37,34 +50,42 @@
     <main id="top">
       <section class="hero container">
         <div class="hero-copy">
-          <h1>Shaun Cheng</h1>
-          <p class="hero-role">Full-stack web &amp; mobile developer · Team Lead at Point Seven Studio</p>
-          <p class="hero-lede">
-            I build web, mobile, AI and blockchain products end to end — from the interface to the
-            API to the app store release. 11 years in software, 8 of them shipping React, Node.js,
-            Angular and React Native in production.
+          <h1 data-reveal>Shaun Cheng</h1>
+          <p class="hero-role" data-reveal>Full-stack web &amp; mobile developer · Team Lead at Point Seven Studio</p>
+          <p class="hero-lede" data-reveal>
+            Senior full-stack developer with 11 years in software, 8 of them shipping React,
+            Node.js, Angular and React Native in production.
           </p>
-          <p class="hero-meta">Based in Beiseker, Alberta, Canada</p>
-          <div class="hero-actions">
+          <p class="hero-meta" data-reveal>Based in Beiseker, Alberta, Canada</p>
+          <div class="hero-actions" data-reveal>
             <a class="button primary" href="mailto:shaun@pointsevenstudio.com">Get in touch</a>
             <a class="button" href="#work">See my work</a>
           </div>
         </div>
-        <img class="hero-photo" src="./assets/shaun-cheng.png" alt="Portrait of Shaun Cheng" width="320" height="320" />
+        <img class="hero-photo" data-reveal src="./assets/shaun-cheng.png" alt="Portrait of Shaun Cheng" width="320" height="320" />
       </section>
 
       <section class="container facts" aria-label="Career highlights">
-        <div><strong>11+</strong><span>years building software</span></div>
-        <div><strong>8+</strong><span>years with React &amp; Node.js</span></div>
-        <div><strong>12</strong><span>mobile apps shipped</span></div>
-        <div><strong>63k</strong><span>downloads in an app's first month</span></div>
+        <div data-reveal><strong>11+</strong><span>years building software</span></div>
+        <div data-reveal><strong>8+</strong><span>years with React &amp; Node.js</span></div>
+        <div data-reveal><strong>12</strong><span>mobile apps shipped</span></div>
+        <div data-reveal><strong>63k</strong><span>downloads in an app's first month</span></div>
+      </section>
+
+      <section class="statement" data-statement-section>
+        <div class="container statement-sticky">
+          <p class="statement-text" data-statement>
+            I build web, mobile, AI and blockchain products end to end — from the interface, to the
+            API, to the app store release.
+          </p>
+        </div>
       </section>
 
       <section class="container section" id="work">
-        <h2 class="section-title">Selected work</h2>
+        <h2 class="section-title" data-reveal>Selected work</h2>
 
         <div class="projects">
-          <article class="project project-wide">
+          <article class="project project-wide" data-reveal>
             <a class="project-shot" href="https://cdsvic.org.au/" target="_blank" rel="noreferrer">
               <img src="./assets/projects/cds.jpg" alt="Homepage of Victoria's Container Deposit Scheme website" loading="lazy" width="1200" height="750" />
             </a>
@@ -83,7 +104,7 @@
             </div>
           </article>
 
-          <article class="project">
+          <article class="project" data-reveal>
             <a class="project-shot" href="https://www.drowzee.com/" target="_blank" rel="noreferrer">
               <img src="./assets/projects/drowzee.jpg" alt="Drowzee EEG sleep earbuds product render" loading="lazy" width="1200" height="750" />
             </a>
@@ -101,7 +122,7 @@
             </div>
           </article>
 
-          <article class="project">
+          <article class="project" data-reveal>
             <a class="project-shot" href="https://ai4-2024-website.web.app/" target="_blank" rel="noreferrer">
               <img src="./assets/projects/ai4.jpg" alt="Ai4 2024 conference website pass selection section" loading="lazy" width="1200" height="750" />
             </a>
@@ -119,7 +140,7 @@
             </div>
           </article>
 
-          <article class="project">
+          <article class="project" data-reveal>
             <a class="project-shot" href="https://apps.apple.com/us/app/beyond-finance/id1545633608" target="_blank" rel="noreferrer">
               <img src="./assets/projects/beyond.jpg" alt="Beyond Finance app listing on the App Store" loading="lazy" width="1200" height="750" />
             </a>
@@ -137,7 +158,7 @@
             </div>
           </article>
 
-          <article class="project">
+          <article class="project" data-reveal>
             <a class="project-shot" href="https://bitgraphix.netlify.app/" target="_blank" rel="noreferrer">
               <img src="./assets/projects/bitgraphix.jpg" alt="Bitgraphix homepage with 3D Bitcoin artwork" loading="lazy" width="1200" height="750" />
             </a>
@@ -158,10 +179,10 @@
       </section>
 
       <section class="container section" id="experience">
-        <h2 class="section-title">Experience</h2>
+        <h2 class="section-title" data-reveal>Experience</h2>
 
         <ol class="timeline">
-          <li>
+          <li data-reveal>
             <span class="when">2025 — Present</span>
             <div>
               <h3>Team Lead &amp; Senior AI Engineer</h3>
@@ -173,7 +194,7 @@
               </ul>
             </div>
           </li>
-          <li>
+          <li data-reveal>
             <span class="when">2024</span>
             <div>
               <h3>Front-end Angular Expert</h3>
@@ -181,7 +202,7 @@
               <p>Led Angular delivery, code reviews and sprint milestones; built admin portals and APIs across Rails and React systems.</p>
             </div>
           </li>
-          <li>
+          <li data-reveal>
             <span class="when">2023</span>
             <div>
               <h3>Senior Full-stack Developer</h3>
@@ -189,7 +210,7 @@
               <p>Public and member portals with React, Next.js, Auth0, Strapi, GraphQL, PostgreSQL, Prisma, tRPC and Mapbox.</p>
             </div>
           </li>
-          <li>
+          <li data-reveal>
             <span class="when">2022</span>
             <div>
               <h3>Senior React Native Developer</h3>
@@ -197,7 +218,7 @@
               <p>CI/CD, Fastlane releases, in-app feedback and production mobile delivery.</p>
             </div>
           </li>
-          <li>
+          <li data-reveal>
             <span class="when">2021 — 2022</span>
             <div>
               <h3>Senior Full-stack Developer</h3>
@@ -205,7 +226,7 @@
               <p>Web3 dashboards, NFT commerce flows, MetaMask integration and Netlify deployments.</p>
             </div>
           </li>
-          <li>
+          <li data-reveal>
             <span class="when">2010 — 2022</span>
             <div>
               <h3>Freelance Software Developer</h3>
@@ -217,25 +238,25 @@
       </section>
 
       <section class="container section" id="skills">
-        <h2 class="section-title">Skills</h2>
+        <h2 class="section-title" data-reveal>Skills</h2>
 
         <dl class="skills">
-          <div><dt>Front end</dt><dd>React, Angular, Vue, Next.js, Svelte, Redux, Tailwind CSS, Material UI</dd></div>
-          <div><dt>Back end</dt><dd>Node.js, Express, NestJS, Django, Flask, Ruby on Rails, GraphQL, REST, tRPC, Strapi</dd></div>
-          <div><dt>Mobile</dt><dd>React Native, Swift, Objective-C, Android (Java), Flutter, Ionic, Fastlane</dd></div>
-          <div><dt>AI &amp; data</dt><dd>Python, machine learning, LLMs, OpenAI API, D3.js, Highcharts</dd></div>
-          <div><dt>Blockchain</dt><dd>Ethereum, Solidity, Solana, Web3.js, smart contracts, NFT marketplaces</dd></div>
-          <div><dt>Cloud &amp; DevOps</dt><dd>AWS, Google Cloud, Azure, Firebase, Docker, Kubernetes, CircleCI, Vercel</dd></div>
+          <div data-reveal><dt>Front end</dt><dd>React, Angular, Vue, Next.js, Svelte, Redux, Tailwind CSS, Material UI</dd></div>
+          <div data-reveal><dt>Back end</dt><dd>Node.js, Express, NestJS, Django, Flask, Ruby on Rails, GraphQL, REST, tRPC, Strapi</dd></div>
+          <div data-reveal><dt>Mobile</dt><dd>React Native, Swift, Objective-C, Android (Java), Flutter, Ionic, Fastlane</dd></div>
+          <div data-reveal><dt>AI &amp; data</dt><dd>Python, machine learning, LLMs, OpenAI API, D3.js, Highcharts</dd></div>
+          <div data-reveal><dt>Blockchain</dt><dd>Ethereum, Solidity, Solana, Web3.js, smart contracts, NFT marketplaces</dd></div>
+          <div data-reveal><dt>Cloud &amp; DevOps</dt><dd>AWS, Google Cloud, Azure, Firebase, Docker, Kubernetes, CircleCI, Vercel</dd></div>
         </dl>
       </section>
 
       <section class="container section contact" id="contact">
-        <h2>Have a project in mind?</h2>
-        <p>
+        <h2 data-reveal>Have a project in mind?</h2>
+        <p data-reveal>
           I'm currently with Point Seven Studio and open to conversations about web, mobile, AI and
           blockchain products.
         </p>
-        <a class="contact-email" href="mailto:shaun@pointsevenstudio.com">shaun@pointsevenstudio.com</a>
+        <a class="contact-email" data-reveal href="mailto:shaun@pointsevenstudio.com">shaun@pointsevenstudio.com</a>
       </section>
     </main>
 
